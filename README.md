@@ -2,7 +2,7 @@
 
 Web-based Point of Sale (POS) system developed for **Ayam Geprek President** to streamline restaurant operations, including cashier transactions, inventory management, sales reporting, and business monitoring.
 
-![Ayam Geprek President POS](./docs/images/pos-uiux.png)
+![Ayam Geprek President POS](./docs/images/pos-uiux-upt.png)
 
 ## Features
 
